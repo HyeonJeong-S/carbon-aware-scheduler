@@ -11,7 +11,7 @@
 [![Dash](https://img.shields.io/badge/Dashboard-Dash-3F4F75?logo=plotly&logoColor=white)](https://dash.plotly.com/)
 [![Carbon](https://img.shields.io/badge/탄소%20절감-−63.03%25-2ea043)](#impact)
 
-2026.07 ~ 진행 중 · 4인 팀 개발 · 정보과학회논문지 투고 준비
+2026.07 ~ 진행 중 · 4인 팀 개발 · 정보과학회논문지 심사 중
 
 </div>
 
@@ -28,7 +28,7 @@
 | ③ | [`interface/`](interface/) | 탄소 자료·예측을 모듈에 넘기는 공용 API, 통합 대시보드 |
 | ④ | [`load_balancer/`](load_balancer/) | 작업 생성기와 작업 자료(합성·Azure), v1 로드밸런서 |
 | ⑤ | [`scheduler/`](scheduler/) | v1 시간 이동 스케줄러, v2 CAST(`joint.py`, `run_v2.py`)와 실험 결과 `data/v2/` |
-| — | [`paper/`](paper/) · [`presentation/`](presentation/) · [`tests/`](tests/) | 논문(안내: `paper/폴더안내.txt`) · 발표 · 테스트 |
+| — | [`paper/`](paper/) · [`presentation/`](presentation/) · [`tests/`](tests/) | 논문 · 발표 · 테스트 |
 
 ### 폴더 안 (중요한 것만 — 펼쳐서 보기)
 
@@ -205,8 +205,6 @@ ROS 같은 런타임 없이 Python 패키지 넷으로 끊었습니다. 실험�
 
 ## Contributions
 
-수식과 측정 근거는 [논문 본문](paper/CAST_JOK_v2.pdf)과 [공식 명세](paper/문서/공식.txt)에 있습니다.
-
 ### 가중치를 고정하지 않는다 — 슬롯마다 파레토 무릎점
 
 <img src="paper/diagram/fig3_loadbalancer.png" width="300" align="right"/>
@@ -346,12 +344,6 @@ cast-dashboard                   # http://127.0.0.1:8050
 
 | | |
 |---|---|
-| [논문 (PDF)](paper/CAST_JOK_v2.pdf) | 정보과학회논문지 **투고 예정본** |
-| [공식 명세](paper/문서/공식.txt) | 기호·수식 단일 기준 — 코드와 다르면 이 파일이 맞다 |
-| [작업 일지](paper/문서/정리.txt) | 날짜별 실험·수정 기록과 사고 전말 |
-| [그림 검수 규약](paper/문서/그림_검수규약.txt) | 렌더해서 400 % 확대로 본다 — 코드만 읽고 판단하지 않는다 |
-| [영문 용어집](paper/문서/영문화_용어집_확정.txt) | 용어마다 출처 표시 (초록/원문/관행/조어) |
-| [JOK 투고규정 전문](paper/문서/JOK규정_전문.txt) | 근거 URL 10개와 md5 포함 |
 | 모듈별 README | [LSTM](carbon_forecast_lstm/README.md) · [로드밸런서](load_balancer/README.md) · [스케줄러](scheduler/README.md) · [인터페이스](interface/README.md) |
 
 ---
@@ -372,7 +364,7 @@ cast-dashboard                   # http://127.0.0.1:8050
 | 소스 코드 | [MIT License](LICENSE) |
 | [`paper/`](paper/) — 논문·그림·작업 문서 | **저작권 유보** · All rights reserved ([전문](paper/LICENSE)) |
 
-논문은 정보과학회논문지 투고 예정본입니다. 열람은 자유이나 저자의 사전 허락 없이
+논문은 정보과학회논문지 심사 중입니다. 열람은 자유이나 저자의 사전 허락 없이
 복제·재배포하거나 다른 학술지·프리프린트 서버에 제출할 수 없습니다. 인용은 통상의
 학술 관행에 따릅니다.
 
